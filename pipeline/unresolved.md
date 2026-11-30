@@ -11,3 +11,5 @@
 - 2026-11-16 [Khám Phá Icon Siam Thailand | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/ImDEvqffG4g?t=1762) — tried: THE LOCAL By Oamthong Thai Cuisine
 - 2026-11-16 [Khám Phá Icon Siam Thailand | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/ImDEvqffG4g?t=2081) — tried: Kub Kao Kub Pla ICONSIAM
 - 2026-11-16 [Khám Phá Icon Siam Thailand | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/ImDEvqffG4g?t=2396) — tried: Sân bay Thái Lan
+- 2026-11-30 [3 Quán Lai Rai Ở Sài Gòn | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/4CY5rIwrTaQ?t=421) — tried: Hàng Dương Quán
+- 2026-11-30 [Mùa Thu Hà Nội 2026 | Đạo diễn Nguyễn Quang Dũng.](https://youtu.be/-eO30N_HGO4?t=17) — tried: Phở Dậu
