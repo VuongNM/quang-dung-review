@@ -13,3 +13,7 @@
 - 2026-11-16 [Khám Phá Icon Siam Thailand | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/ImDEvqffG4g?t=2396) — tried: Sân bay Thái Lan
 - 2026-11-30 [3 Quán Lai Rai Ở Sài Gòn | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/4CY5rIwrTaQ?t=421) — tried: Hàng Dương Quán
 - 2026-11-30 [Mùa Thu Hà Nội 2026 | Đạo diễn Nguyễn Quang Dũng.](https://youtu.be/-eO30N_HGO4?t=17) — tried: Phở Dậu
+- 2026-12-14 [Sức Khoẻ Sau Một Năm Làm Food Reviewer | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/LpjsL4UNwnA?t=21) — tried: Những chia sẻ của Dũng vể sức khoẻ hiện tại
+- 2026-12-14 [Sức Khoẻ Sau Một Năm Làm Food Reviewer | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/LpjsL4UNwnA?t=210) — tried: Thói quen sức khoẻ buổi sáng
+- 2026-12-14 [Sức Khoẻ Sau Một Năm Làm Food Reviewer | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/LpjsL4UNwnA?t=543) — tried: Làm việc buổi sáng
+- 2026-12-14 [Sức Khoẻ Sau Một Năm Làm Food Reviewer | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/LpjsL4UNwnA?t=1318) — tried: Ăn tối
