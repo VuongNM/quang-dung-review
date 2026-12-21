@@ -17,3 +17,4 @@
 - 2026-12-14 [Sức Khoẻ Sau Một Năm Làm Food Reviewer | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/LpjsL4UNwnA?t=210) — tried: Thói quen sức khoẻ buổi sáng
 - 2026-12-14 [Sức Khoẻ Sau Một Năm Làm Food Reviewer | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/LpjsL4UNwnA?t=543) — tried: Làm việc buổi sáng
 - 2026-12-14 [Sức Khoẻ Sau Một Năm Làm Food Reviewer | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/LpjsL4UNwnA?t=1318) — tried: Ăn tối
+- 2026-12-21 [Món Ngon Trên Đường Ký Con | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/Bn1IBTFaOC4?t=763) — tried: Hà Ký CN 2
