@@ -18,3 +18,14 @@
 - 2026-12-14 [Sức Khoẻ Sau Một Năm Làm Food Reviewer | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/LpjsL4UNwnA?t=543) — tried: Làm việc buổi sáng
 - 2026-12-14 [Sức Khoẻ Sau Một Năm Làm Food Reviewer | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/LpjsL4UNwnA?t=1318) — tried: Ăn tối
 - 2026-12-21 [Món Ngon Trên Đường Ký Con | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/Bn1IBTFaOC4?t=763) — tried: Hà Ký CN 2
+- 2026-12-28 [Chọn Cảnh Miền Tây Cùng Jimny | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/mekhYZYENPo?t=385) — tried: Trên đường về miền Tây
+- 2026-12-28 [Chọn Cảnh Miền Tây Cùng Jimny | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/mekhYZYENPo?t=789) — tried: Gặp gỡ Phúc Đạo Diễn
+- 2026-12-28 [Chọn Cảnh Miền Tây Cùng Jimny | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/mekhYZYENPo?t=1289) — tried: Ghé thăm các địa điểm ở An Giang
+- 2026-12-28 [Chọn Cảnh Miền Tây Cùng Jimny | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/mekhYZYENPo?t=1469) — tried: Rừng Tràm Trà Sư
+- 2026-12-28 [Chọn Cảnh Miền Tây Cùng Jimny | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/mekhYZYENPo?t=1649) — tried: Merperle Núi Sam Resort
+- 2026-12-28 [Chọn Cảnh Miền Tây Cùng Jimny | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/mekhYZYENPo?t=1850) — tried: Cơm Bò Sáu lụa
+- 2026-12-28 [Chọn Cảnh Miền Tây Cùng Jimny | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/mekhYZYENPo?t=1916) — tried: Làng Truyền thống người Chăm
+- 2026-12-28 [Chọn Cảnh Miền Tây Cùng Jimny | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/mekhYZYENPo?t=2127) — tried: Dệt nhuộm Tám Lăng
+- 2026-12-28 [Chọn Cảnh Miền Tây Cùng Jimny | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/mekhYZYENPo?t=2206) — tried: Phà Tân Châu
+- 2026-12-28 [Chọn Cảnh Miền Tây Cùng Jimny | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/mekhYZYENPo?t=2261) — tried: Khu Du Lịch Sinh Thái Cồn Én
+- 2026-12-28 [Chọn Cảnh Miền Tây Cùng Jimny | Đạo diễn Nguyễn Quang Dũng](https://youtu.be/mekhYZYENPo?t=2563) — tried: Tổng kết chuyến đi
